@@ -1,0 +1,20 @@
+[
+  {
+    "observation_id": "r1",
+    "date": "2011-01-02",
+    "hour": "8",
+    "target": "10"
+  },
+  {
+    "observation_id": "r2",
+    "date": "2011-01-03",
+    "hour": "9",
+    "target": "20"
+  },
+  {
+    "observation_id": "r3",
+    "date": "2011-02-01",
+    "hour": "10",
+    "target": "30"
+  }
+]
